@@ -94,7 +94,8 @@ fun KKGameApp(context: Context) {
         background = Bg, surface = Panel, primary = Cyan, secondary = Pink,
         onBackground = Color.White, onSurface = Color.White
     )) {
-        Row(Modifier.fillMaxSize().background(Bg)) {
+        Surface(Modifier.fillMaxSize(), color = Bg, contentColor = Color.White) {
+        Row(Modifier.fillMaxSize()) {
             NavigationRail(
                 containerColor = Color(0xFF0E121B),
                 header = {
@@ -142,6 +143,7 @@ fun KKGameApp(context: Context) {
                     else -> SettingsPage()
                 }
             }
+        }
         }
     }
 }
